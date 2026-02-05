@@ -1,0 +1,16 @@
+# EnvironXment files
+.env
+.env.save
+
+# Virtual environment
+venv/
+
+# Editor history
+.history/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
